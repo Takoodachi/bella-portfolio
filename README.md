@@ -14,7 +14,7 @@ so nothing is ever lost.
 
 - **Pages** lists every tab: Home, Writing, Leadership & Community, Photography & Performance, About,
   and Résumé. Open one and its sections appear in the order they show on the site.
-- **Site settings** holds your email, LinkedIn link, the résumé PDF, and the footer text.
+- **Site settings** holds your email, the résumé PDF, and the footer text.
 - Each page also has **Browser tab & search results** — the title in the browser tab and the sentence
   Google shows.
 
@@ -40,9 +40,6 @@ video: paste the YouTube or Vimeo link. It replaces the "coming soon" box and pl
 **Replace the résumé.** Site settings → Résumé PDF → upload the new file. **Remove your phone number and
 home address first** — the site is public.
 
-**Add your LinkedIn.** Site settings → LinkedIn profile link. It shows up on the Résumé page, the About
-page, and every footer.
-
 **Links** can point to a page on the site (`writing.html`, or a section like `leadership.html#aafc`) or
 to any full web address.
 
@@ -55,7 +52,6 @@ the website's rules, makes the change, checks it, and publishes it.
 
 ## Still waiting for content
 
-- LinkedIn profile link
 - The Asian American Footsteps Conference highlights video
 - Poems — add them as pieces with the type "Poetry", then remove the Poetry "coming soon" card
 - The link to *The Spire* (add it to The Spire card)

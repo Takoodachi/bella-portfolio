@@ -97,7 +97,6 @@ data: about
         <p style="color:rgba(238,231,217,.7);max-width:52ch;margin:0 auto 2rem">{{ d.resume_band.text | escape }}</p>
         <p style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
           <a class="btn" href="{{ site.data.site.resume }}" target="_blank" rel="noopener">{{ d.resume_band.resume_button | escape }} <span class="arr">↗</span></a>
-          {% include linkedin.html cls="btn" soon="LinkedIn coming soon" %}{{ d.resume_band.linkedin_button | escape }} ↗</a>
         </p>
       </div>
     </div>

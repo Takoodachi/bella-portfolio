@@ -54,20 +54,11 @@ pdf_viewer: true
         </figure>
       </div>
 
-      {%- assign li = s.linkedin | strip | remove_first: "https://" | remove_first: "http://" | remove_first: "www." %}
-      {%- if li == "" %}{% assign li = c.linkedin_text %}{% endif %}
-      {%- assign li_last = li | slice: -1, 1 %}
-      {%- if li_last == "/" %}{% assign n = li.size | minus: 1 %}{% assign li = li | slice: 0, n %}{% endif %}
       <div class="contact-cards" data-stagger="0.12">
         <a class="contact-card reveal" href="mailto:{{ s.email }}">
           <p class="cc-label">{{ c.email_label | escape }}</p>
           <p class="cc-value">{{ s.email | escape | replace: "@", "@<wbr>" }}</p>
           <p class="cc-note">{{ c.email_note | escape }}</p>
-        </a>
-        {% include linkedin.html cls="contact-card reveal" %}
-          <p class="cc-label">{{ c.linkedin_label | escape }}</p>
-          <p class="cc-value">{{ li | escape | replace: "/in/", "/in/<wbr>" }}</p>
-          <p class="cc-note">{{ c.linkedin_note | escape }}</p>
         </a>
       </div>
     </div>

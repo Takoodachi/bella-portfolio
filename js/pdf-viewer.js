@@ -53,7 +53,7 @@
       if (pending) { pending = false; render(); }
     }
     Promise.all(jobs).then(done, done);
-    pageEl.textContent = continuous ? pdf.numPages + " pages" : pageNum + " / " + pdf.numPages;
+    pageEl.textContent = continuous ? pdf.numPages + (pdf.numPages === 1 ? " page" : " pages") : pageNum + " / " + pdf.numPages;
     zoomEl.textContent = Math.round(zoom * 100) + "%";
   }
 

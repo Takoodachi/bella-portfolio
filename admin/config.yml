@@ -766,11 +766,13 @@ collections:
         widget: list
         required: false
         summary: '{{fields.number}} {{fields.label}}'
-        fields: &id003
-        - name: number
+        fields:
+        - &id003
+          name: number
           label: Number
           widget: string
-        - name: label
+        - &id004
+          name: label
           label: Label
           widget: string
       - name: image
@@ -859,7 +861,9 @@ collections:
         widget: list
         required: false
         summary: '{{fields.number}} {{fields.label}}'
-        fields: *id003
+        fields:
+        - *id003
+        - *id004
       - name: button
         label: Button
         widget: object
@@ -1406,9 +1410,6 @@ collections:
       - name: resume_button
         label: Résumé button text
         widget: string
-      - name: linkedin_button
-        label: LinkedIn button text
-        widget: string
   - name: resume
     label: Résumé
     file: _data/resume.yml
@@ -1483,15 +1484,6 @@ collections:
       - name: email_note
         label: Email card note
         widget: string
-      - name: linkedin_label
-        label: LinkedIn card label
-        widget: string
-      - name: linkedin_text
-        label: LinkedIn text before a link is added
-        widget: string
-      - name: linkedin_note
-        label: LinkedIn card note
-        widget: string
 - name: settings
   label: Site settings
   icon: settings
@@ -1506,11 +1498,6 @@ collections:
       label: Email address
       widget: string
       hint: Used on the Résumé page and in every footer.
-    - name: linkedin
-      label: LinkedIn profile link
-      widget: string
-      hint: Paste the full link (https://www.linkedin.com/in/…). Leave empty to show 'coming soon'.
-      required: false
     - name: resume
       label: Résumé PDF
       widget: file

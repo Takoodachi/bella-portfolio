@@ -27,7 +27,7 @@ This repo is public and GitHub Pages serves it, so never put secrets or private 
 | Photography & Performance | `photography-performance.html` | `_data/photography.yml` |
 | About | `about.html` | `_data/about.yml` |
 | Résumé ↗ | `contact.html` | `_data/resume.yml` |
-| (every page) | `_layouts/default.html` | `_data/site.yml` (email, LinkedIn, résumé PDF, footer), `_data/nav.yml` (site map — not in the editor) |
+| (every page) | `_layouts/default.html` | `_data/site.yml` (email, résumé PDF, footer), `_data/nav.yml` (site map — not in the editor) |
 
 - `admin/index.html` loads Sveltia CMS; `admin/config.yml` defines every editable field. Field names must
   match the keys in `_data/*.yml`, and the editor only saves fields it knows — so when you add, rename or
@@ -35,7 +35,7 @@ This repo is public and GitHub Pages serves it, so never put secrets or private 
   `python tools/check_cms.py` (it must print OK).
 - `_includes/`: `hero.html` (inner-page hero), `md.html` / `mdi.html` (Markdown → HTML; external links get
   `target="_blank"`), `img.html`, `card.html`, `honors.html`, `stats.html` (big-number row), `video.html` (YouTube/Vimeo link → embed, else
-  a "coming soon" box), `linkedin.html` (real profile once `site.yml` has one).
+  a "coming soon" box).
 - `js/main.js` — page transitions, scroll reveals, nav, cursor, lightbox, story cards, Chapters slider,
   piece reader, back-to-top, and `markVietnamese()` (see below).
 - `js/pdf-viewer.js` — wires up only the **first** `.pdf-viewer` on a page; `data-continuous` stacks all pages.
@@ -65,7 +65,7 @@ This repo is public and GitHub Pages serves it, so never put secrets or private 
   copyrighted images (e.g. newspaper cartoons) stay off the site.
 - Some text is still stand-in wording written for Bella to replace (home tagline and intro, About intro,
   story-card headlines and values, the AAFC recap, the Photography & Performance hero line, artist
-  statement and performance reflections). Still missing: LinkedIn URL, the AAFC highlights video (the only video slot), poems,
+  statement and performance reflections). Still missing: the AAFC highlights video (the only video slot), poems,
   The Spire link, Junior Thesis, Special Olympics photos.
 
 ## Editor sign-in (Sveltia CMS)
