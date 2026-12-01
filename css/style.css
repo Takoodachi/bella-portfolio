@@ -1178,6 +1178,7 @@ p + p { margin-top: 1.1em; }
 
 /* Placeholder card (missing content) */
 .ph-card {
+  display: block; /* also when the card is a link */
   border: 1px dashed rgba(42, 41, 40, 0.35);
   border-radius: var(--radius);
   padding: clamp(1.4rem, 3vw, 2.2rem);

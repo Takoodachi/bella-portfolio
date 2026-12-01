@@ -404,10 +404,17 @@ collections:
             - name: caption
               label: Caption
               widget: string
-      - name: review
-        label: The Governor's Review (flip-book)
-        widget: object
+      - name: reviews
+        label: The Governor's Review (flip-books)
+        widget: list
+        summary: '{{fields.issue}} · {{fields.title}}'
+        collapsed: true
+        hint: One flip-book per issue, newest first. Add an issue to give it its own flip-book.
         fields:
+        - name: issue
+          label: Issue
+          widget: string
+          hint: e.g. Fall 2026. Shown at the top of every magazine page.
         - name: eyebrow
           label: Small label
           widget: string

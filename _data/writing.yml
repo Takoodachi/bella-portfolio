@@ -341,10 +341,66 @@ journalism:
         My parents crossed an ocean believing that education could change a life. Meeting Thao My and the Phu Hai students reminded me that, for many children, that same possibility begins with something much smaller: a borrowed laptop, a handwritten notebook, and the courage to speak one unfamiliar sentence at a time.
 
         For four years, I thought I knew the girl inside that small square on my screen. I had really only known the silence before she found her voice.
-  review:
+  reviews:
+  - issue: Fall 2026
+    eyebrow: The Governor's Review · Fall 2026
+    heading: Gen Z’s Midterms
+    intro: I co-founded *The Governor's Review*, our school's first political and economic journal, and now serve as its managing editor. This is my feature from the Fall 2026 issue — turn the pages to read it.
+    cover: /assets/writing/governors-review-fall-2026-cover.jpg
+    cover_alt: 'Cover of The Governor’s Review, Fall 2026: a hand dropping a ballot printed with the American flag into a ballot box. Cover lines include “Gen Z’s Midterms” and “The Next Electorate.”'
+    kicker: U.S. Politics
+    title: Gen Z’s Midterms
+    dek: The 2026 midterms reveal how younger voters are responding to a changing political landscape
+    byline: By Bella Duong
+    lead_in: Everyone’s saying
+    body: |-
+      the government is failing [us](https://www.pewresearch.org/politics/2025/12/04/public-trust-in-government-1958-2025/). It makes many wonder: Why should we even vote?
+
+      Around [50 million](https://www.theguardian.com/us-news/2026/sep/09/progressive-democrats-young-voters-midterms) young people in the United States are old enough to vote in 2026, but nearly half of them aren’t even registered. Older generations love to label young people as lazy or unconcerned about the future. That’s wrong. Gen Z is actually under intense pressure. They care deeply about the country, but financial stress and broken promises keep them away from voting booths.
+
+      #### Financial Stress
+
+      [The 53rd Harvard Youth Poll](https://iop.harvard.edu/press-releases/harvard-youth-poll-democrats-lead-37-points-among-likely-young-voters) surveyed 18 to 29 year old voters. Only 9 percent believe the country is moving in the right direction. Many young Americans have questioned their future economically, with nearly half concerned about their personal finances since Donald Trump took office. These are the issues that young voters prioritize with the first one being the cost of living.
+
+      Furthermore, a survey by the [Nationwide Retirement Institute](https://fortune.com/2026/10/24/gen-z-baby-boomers-midterms-investing-patterns/) found that 72% of young investors had already made changes to their investment or retirement plans ahead of the November midterm elections. That number drops to just 40% across all generations. Mark Hackett, a chief market strategist at Nationwide, notes that technology has changed how young people manage their money. Young investors can check stock updates and make trades with a few taps on their phone. Political and economic news is always within reach, making impulsive financial decisions easier than ever. Many young Americans are also worried about artificial intelligence threatening their future job security. These [concerns](https://www.pewresearch.org/short-reads/2026/08/18/young-adults-in-the-us-are-increasingly-wary-of-ai-concerned-it-will-take-jobs/) extend into the voting booth. Questions about employment, financial stability, and the future of the job market are shaping what young voters expect from political leaders and the policies they support.
+
+      #### Feeling Let Down by Both Parties
+
+      Gen Z is becoming more skeptical about both parties. Many feel let down by those in power.
+
+      In 2024, young voters helped Donald Trump win the presidency. He received [46%](https://circle.tufts.edu/latest-research/overall-youth-turnout-down-2020-strong-battleground-states) of votes from 18-29 year olds, up 10 percentage points from 2020, when he won just 36% of the youth vote. Two years later, a lot of that support had faded. [Navigation Research](https://www.npr.org/2026/10/16/nx-s1-5993835/gen-z-trump-voting-support) found that nearly one-third of Gen Z voters who backed Mr. Trump in 2024 now regret their decision. They also looked at focus groups of young voters from Florida, Mississippi, Ohio, Texas, and South Carolina who voted for Mr. Trump. Many of them expressed their frustration over unkept promises. John, a 29 year old voter from Florida said, “I just feel like nothing went correctly. I just feel like everything got worse,” reflecting how many voters feel. [One-third](https://www.npr.org/2026/10/16/nx-s1-5993835/gen-z-trump-voting-support) of young voters who supported Mr. Trump regret their decision.
+
+      That doesn’t mean that they are voting for the Democrats. [Two-thirds](https://iop.harvard.edu/press-releases/harvard-youth-poll-democrats-lead-37-points-among-likely-young-voters) of young Americans disapprove of Democrats’ performance in Congress, despite the party’s 37 point lead among the same demographic. That says a lot about the current political climate. Many prefer one party over the other while still remaining unhappy with its leadership. Furthermore, only [one in three](https://iop.harvard.edu/press-releases/harvard-youth-poll-democrats-lead-37-points-among-likely-young-voters) young Americans trust that the 2026 elections will be fair and accurate. For a generation that has grown up hearing that voting is one of the most important ways to make your voice heard, this is quite disappointing.
+
+      #### Why Voting Isn’t Easy
+
+      It’s easy to blame low turnout rates on bad attitudes, but the legal system is also to blame, making things harder than they need to be.
+
+      In 1971, the US passed the [26th Amendment](https://www.youthrights.org/how-young-voters-are-being-disenfranchised-in-the-2026-midterm-elections/) which lowered the voting age from 21 down to 18. The reason behind this was because the government was drafting 18 year old men to fight in the Vietnam War, but those same young men couldn’t even vote for the leaders sending them there.
+
+      Even though 18 year olds won the right to vote back then, state governments have put up new barriers. Many states have closed polling locations near college campuses and have mandated strict ID requirements. Additionally, many college students live far away from their permanent homes so they lack personal vehicles plus many have never dealt with election paperwork before. State officials should be making the process easier because it would give more young people a fair opportunity to participate in elections. They are instead, making it harder.
+
+      [*The Guardian*](https://www.theguardian.com/us-news/2026/sep/09/progressive-democrats-young-voters-midterms) shows that once Gen Z voters actually register, they have similar turnout rates close to the adults over 30 years old. This suggests that young people are willing to participate when they are registered. In [Pennsylvania](https://www.theguardian.com/commentisfree/2026/jun/21/young-people-voter-registration), more than 80% of registered 18-year-olds voted in both the 2020 and 2024 presidential elections. This shows how much participation can increase once young people are able to access the ballot.
+
+      #### Engagement Tactics
+
+      The traditional political outreach methods such as formal speeches and campaign phone calls don’t always connect with young people. Some organizations are trying a different approach.
+
+      [*Donuts + Democracy*](https://www.theguardian.com/us-news/2026/sep/09/progressive-democrats-young-voters-midterms) brings voter engagement directly to college campuses. The organization hands out donuts and gives students a chance to talk about politics in a more relaxed setting. These conversations can make a difference. For example, a California State University student initially had no plans to vote. After a conversation, she scanned a QR code to learn more about getting involved.
+
+      There are much larger organizations as well. [*When We All Vote*](https://www.theguardian.com/us-news/2026/sep/09/progressive-democrats-young-voters-midterms), founded by Michelle Obama, hosted more than 500 Party and the Polls events in 2024. This year, the organization hopes to hold 5,000 events and reach 20 million young voters. Their goal is to make voting more accessible and give young people a reason to participate.
+
+      #### Conclusion
+
+      Unlike what the older generation may think, Gen Z actually has a significant say in the direction of the country. [According to CIRCLE at Tufts University](https://circle.tufts.edu/2026-election), an estimated 27% of young Americans ages 18-29 voted, making this the second-highest youth turnout in a midterm election in the past 30 years. Young voters also backed Democratic House candidates by a 35-point margin with 66% voting Democratic and 31% voting Republican. These results show the influence young voters can have when they participate. [Gen Z has been called the future](https://news.berkeley.edu/2024/06/26/young-voters-have-growing-power-but-broken-politics-leave-them-fatalistic-studies-find/) of American politics. With younger generations projected to make up half of the electorate by 2028, their influence will continue to grow. State officials and political leaders will have to take their concerns seriously, making voting more accessible, and give young people reasons to trust the political process. Otherwise, many may continue questioning whether showing up at the polls is worth their time.
+    bio: Bella Duong co-founded *The Governor’s Review*, The Governor’s Academy’s first student political and economic journal, in February 2026 and serves as its managing editor.
+    original: Originally published in *The Governor’s Review*, Fall 2026.
+    issue_link: https://indd.adobe.com/view/08cb1805-5fcc-4f33-8ac2-8b40342b1ac3
+    issue_label: Read the full issue
+  - issue: Spring 2026
     eyebrow: The Governor's Review · Spring 2026
     heading: A New Era of National Security
-    intro: I co-founded *The Governor's Review*, our school's first political and economic journal, and edit it today. This is my feature from the Spring 2026 issue — turn the pages to read it.
+    intro: My feature from the Spring 2026 issue — turn the pages to read it.
     cover: /assets/writing/governors-review-spring-2026-cover.jpg
     cover_alt: Cover of The Governor’s Review, Spring 2026. Cover lines include “A New Era of National Security.”
     kicker: Political Economy

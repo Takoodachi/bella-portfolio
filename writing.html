@@ -94,8 +94,8 @@ magazine: true
         <button class="read-toggle">Read the full piece </button>
       </article>
 
-      <!-- The Governor's Review flip-book -->
-      {%- assign r = j.review %}
+      <!-- The Governor's Review: one flip-book per issue, newest first -->
+      {%- for r in j.reviews %}
       <div class="reveal" style="margin-top:clamp(4rem,8vw,6rem)">
         <p class="eyebrow">{{ r.eyebrow | escape }}</p>
         <h3 style="font-size:clamp(1.6rem,3vw,2.3rem)">{{ r.heading | escape }}</h3>
@@ -109,7 +109,7 @@ magazine: true
         | replace: "<h3>", "<h4>" | replace: "</h3>", "</h4>" | replace: "<h5>", "<h4>" | replace: "</h5>", "</h4>" %}
       {%- assign tail = body | slice: -4, 4 %}
       {%- if tail == "</p>" %}{% assign n = body.size | minus: 4 %}{% assign body = body | slice: 0, n | append: ' <span class="mag-endmark">■</span></p>' %}{% endif %}
-      <div class="mag reveal" data-mag tabindex="0" aria-label="{{ r.eyebrow | replace: ' · ', ', ' | escape }}: {{ r.title | escape }}, {{ r.byline | replace_first: 'By ', 'by ' | escape }}. Use the arrow buttons or arrow keys to turn the pages.">
+      <div class="mag reveal" data-mag data-mag-issue="{{ r.issue | escape }}" tabindex="0" aria-label="{{ r.eyebrow | replace: ' · ', ', ' | escape }}: {{ r.title | escape }}, {{ r.byline | replace_first: 'By ', 'by ' | escape }}. Use the arrow buttons or arrow keys to turn the pages.">
         <div class="mag-stage">
           <div class="mag-scale">
             <div class="mag-book">
@@ -143,6 +143,7 @@ magazine: true
           <button class="pv-btn" type="button" data-mag="next" aria-label="Next page">→</button>
         </div>
       </div>
+      {%- endfor %}
 
       {% include card.html c=j.roadmap cls=" reveal" attrs=' style="margin-top:3.5rem"' %}
     </div>

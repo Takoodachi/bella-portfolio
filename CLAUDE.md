@@ -39,7 +39,8 @@ This repo is public and GitHub Pages serves it, so never put secrets or private 
 - `js/main.js` — page transitions, scroll reveals, nav, cursor, lightbox, story cards, Chapters slider,
   piece reader, back-to-top, and `markVietnamese()` (see below).
 - `js/pdf-viewer.js` — wires up only the **first** `.pdf-viewer` on a page; `data-continuous` stacks all pages.
-- `js/magazine.js` — Governor's Review flip-book; paginates `.mag-flow` at runtime.
+- `js/magazine.js` — Governor's Review flip-books, one per `.mag[data-mag]` (one per issue in
+  `writing.yml` → `journalism.reviews`, newest first); paginates each `.mag-flow` at runtime.
 
 ## Rules that are easy to break
 
